@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="104 88 392 286" width="36" height="26" aria-hidden="true">
+  <defs>
+    <clipPath id="compactLeftClip">
+      <path d="M 192 98 Q 248 92 293 136 L 293 336 Q 246 300 192 296 Z" />
+    </clipPath>
+    <clipPath id="compactRightClip">
+      <path d="M 408 98 Q 352 92 307 136 L 307 336 Q 354 300 408 296 Z" />
+    </clipPath>
+  </defs>
+
+  <g stroke-linecap="square" stroke-linejoin="miter" fill="none">
+    <path d="M 116 144 L 136 144 M 116 144 L 116 362 L 294 362 M 484 144 L 464 144 M 484 144 L 484 362 L 306 362" stroke="#0B1E3F" stroke-width="14" />
+    <path d="M 142 126 L 162 124 L 162 336 Q 228 338 294 358 M 458 126 L 438 124 L 438 336 Q 372 338 306 358" stroke="#1554C0" stroke-width="13" />
+    <path d="M 168 110 L 188 106 L 188 312 Q 244 316 296 352 M 432 110 L 412 106 L 412 312 Q 356 316 304 352" stroke="#0B1E3F" stroke-width="12" />
+    <path d="M 192 98 Q 248 92 300 142 Q 352 92 408 98" stroke="#0B1E3F" stroke-width="12" />
+    <line x1="300" y1="140" x2="300" y2="362" stroke="#0B1E3F" stroke-width="14" />
+  </g>
+
+  <g clip-path="url(#compactLeftClip)">
+    <rect x="200" y="90" width="11" height="260" fill="#1554C0" />
+    <rect x="223" y="90" width="11" height="260" fill="#0B1E3F" />
+    <rect x="246" y="90" width="11" height="260" fill="#1554C0" />
+    <rect x="269" y="90" width="11" height="260" fill="#0B1E3F" />
+    <line x1="190" y1="145" x2="295" y2="164" stroke="#1554C0" stroke-width="7" />
+    <line x1="190" y1="186" x2="295" y2="205" stroke="#1554C0" stroke-width="7" />
+    <line x1="190" y1="227" x2="295" y2="246" stroke="#1554C0" stroke-width="7" />
+    <line x1="190" y1="268" x2="295" y2="287" stroke="#1554C0" stroke-width="7" />
+  </g>
+
+  <g clip-path="url(#compactRightClip)">
+    <rect x="320" y="90" width="11" height="260" fill="#0B1E3F" />
+    <rect x="343" y="90" width="11" height="260" fill="#1554C0" />
+    <rect x="366" y="90" width="11" height="260" fill="#0B1E3F" />
+    <rect x="389" y="90" width="11" height="260" fill="#1554C0" />
+    <line x1="305" y1="164" x2="410" y2="145" stroke="#1554C0" stroke-width="7" />
+    <line x1="305" y1="205" x2="410" y2="186" stroke="#1554C0" stroke-width="7" />
+    <line x1="305" y1="246" x2="410" y2="227" stroke="#1554C0" stroke-width="7" />
+    <line x1="305" y1="287" x2="410" y2="268" stroke="#1554C0" stroke-width="7" />
+  </g>
+</svg>

@@ -1,0 +1,114 @@
+.wrapper {
+  display: contents;
+}
+
+.heightRow {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.heightRow input[type="number"] {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.heightRow select {
+  flex: 0 0 4.625rem;
+  width: 4.625rem;
+}
+
+.checkboxField {
+  margin-bottom: 0.75rem;
+}
+
+.checkboxLabel {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.checkboxLabel input[type="checkbox"] {
+  width: 1rem;
+  height: 1rem;
+  min-height: auto;
+  margin: 0;
+  cursor: pointer;
+  accent-color: var(--accent-primary);
+}
+
+.helperText {
+  font-size: 0.6875rem;
+  color: var(--text-muted);
+}
+
+.borderControlsGrid,
+.colorGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 0.625rem;
+}
+
+.colorField input[type="color"] {
+  padding: 2px 0.25rem;
+  cursor: pointer;
+}
+
+.labelsGrid.labelsGrid {
+  display: grid;
+  grid-template-columns: repeat(var(--label-cols, 2), minmax(0, 1fr));
+  gap: var(--label-gap, 3.5mm);
+  align-content: start;
+}
+
+.labelsGrid .labelCell {
+  box-sizing: border-box;
+  padding: 0.875rem;
+  border-style: var(--label-border-style, solid);
+  border-width: var(--label-border-width, 2px);
+  border-color: var(--label-border-color, var(--accent-primary));
+  border-radius: var(--label-radius, 8px);
+  height: var(--label-height, 64mm);
+  min-height: var(--label-height, 64mm);
+  max-height: var(--label-height, 64mm);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+.labelsGrid .nameOnlyCell {
+  justify-content: center;
+}
+
+.schoolCaption {
+  font-size: 0.75rem;
+  line-height: 1.15;
+  font-weight: 600;
+  color: var(--label-school-color, var(--text-muted));
+}
+
+.studentName {
+  font-size: var(--label-student-font-size, 22px);
+  line-height: 1.1;
+  font-weight: 800;
+  margin: 0.1875rem 0;
+  color: var(--label-student-color, var(--text-main));
+  word-break: break-word;
+}
+
+.nameOnlyCell .studentName {
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
+}
+
+.classroomCaption {
+  font-size: 0.75rem;
+  line-height: 1.15;
+  font-weight: 700;
+  color: var(--label-classroom-color, var(--accent-primary));
+}

@@ -1,0 +1,135 @@
+.sheetContainer {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.zoomToolbar {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  padding: 0.25rem 0.5rem;
+  border-radius: 999px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-sm);
+  z-index: 5;
+}
+
+.zoomBtn,
+.zoomResetBtn {
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface-soft);
+  color: var(--text-main);
+  border-radius: 999px;
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.zoomBtn {
+  width: 1.75rem;
+  height: 1.75rem;
+  font-size: 1rem;
+}
+
+.zoomResetBtn {
+  height: 1.75rem;
+  padding: 0 0.625rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.zoomBtn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.zoomValue {
+  min-width: 2.875rem;
+  text-align: center;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+  font-variant-numeric: tabular-nums;
+}
+
+.zoomViewport {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: visible;
+  display: flex;
+  padding-bottom: 0.25rem;
+  -webkit-overflow-scrolling: touch;
+}
+
+.zoomSizer {
+  position: relative;
+  flex-shrink: 0;
+  margin: 0 auto;
+}
+
+.zoomableSheet.zoomableSheet {
+  zoom: 1 !important;
+  transform: scale(var(--user-sheet-zoom, 1)) !important;
+  transform-origin: top left;
+  margin-bottom: 0 !important;
+}
+
+.posterSheet {
+  padding: 0 !important;
+  height: 297mm;
+  box-sizing: border-box;
+  box-shadow: var(--shadow-sheet);
+}
+
+.posterSheet :global(.sheet-footer) {
+  position: absolute;
+  bottom: 1.5mm;
+  right: 3mm;
+  margin: 0;
+  padding: 0;
+  font-size: 0.5625rem;
+  line-height: 1;
+  pointer-events: none;
+}
+
+@media print {
+  .sheetContainer {
+    display: block !important;
+    width: 210mm !important;
+  }
+
+  .zoomToolbar {
+    display: none !important;
+  }
+
+  .zoomViewport,
+  .zoomSizer {
+    display: block !important;
+    width: 210mm !important;
+    height: 297mm !important;
+    overflow: visible !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  .zoomableSheet.zoomableSheet {
+    zoom: 1 !important;
+    transform: none !important;
+  }
+
+  .posterSheet {
+    padding: 0 !important;
+    height: 297mm !important;
+    box-shadow: var(--shadow-none) !important;
+  }
+}

@@ -1,0 +1,66 @@
+.wrapper {
+  display: contents;
+}
+
+.checkboxRow {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  font-size: 0.875rem;
+  margin-bottom: 0.875rem;
+}
+
+.sheetHeading {
+  margin: 0 0 0.625rem;
+  font-size: 1rem;
+  flex-shrink: 0;
+}
+
+.cardsGrid {
+  flex: 1;
+  min-height: 0;
+  height: 100%;
+  grid-template-columns: repeat(var(--card-cols, 2), minmax(0, 1fr));
+  grid-template-rows: repeat(var(--card-rows, 2), minmax(0, 1fr));
+  gap: var(--card-gap, 10px);
+}
+
+:global(.cut-cell).readingCell {
+  min-width: 0;
+  min-height: 0;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: flex-start;
+  text-align: center;
+  gap: var(--card-inner-gap, 10px);
+  padding: var(--card-padding, 14px);
+  overflow: hidden;
+}
+
+.cardWord {
+  flex: 0 0 auto;
+  width: 100%;
+  text-align: center;
+  font-size: var(--card-font-size, 26px);
+  line-height: 1.15;
+  max-width: 100%;
+  word-break: break-word;
+}
+
+.drawingBox {
+  width: 100%;
+  flex: 1 1 0;
+  min-height: var(--drawing-min-h, 44px);
+  height: 100%;
+  padding: 0.5rem 0.625rem;
+  border: 1px solid var(--border-subtle);
+  border-radius: 0.375rem;
+  font-size: 0.75rem;
+  color: var(--text-subtle);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  box-shadow: var(--shadow-xs);
+}

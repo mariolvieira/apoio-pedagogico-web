@@ -1,0 +1,176 @@
+.wrapper {
+  display: contents;
+}
+
+.heightRow {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  width: 100%;
+}
+
+.heightInput {
+  flex: 1 1 auto;
+  min-width: 110px;
+  width: 100%;
+  height: 40px;
+}
+
+.unitSelect {
+  flex: 0 0 84px;
+  width: 84px;
+  height: 40px;
+}
+
+.checkboxLabel {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.81rem;
+  font-weight: 600;
+  color: var(--text-main);
+  cursor: pointer;
+  user-select: none;
+}
+
+.checkboxInput {
+  width: 18px;
+  height: 18px;
+  min-height: 18px;
+  margin: 0;
+  accent-color: var(--accent-primary);
+  cursor: pointer;
+}
+
+.helperText {
+  color: var(--text-subtle);
+}
+
+.summaryBox {
+  background: var(--bg-surface-soft);
+  border: 1px solid var(--border-subtle);
+  border-radius: 0.5rem;
+  padding: 0.63rem;
+  font-size: 0.81rem;
+  box-shadow: var(--shadow-xs);
+  margin-top: 0.88rem;
+}
+
+.errorText {
+  color: var(--text-danger);
+  font-size: 0.75rem;
+  margin-top: 0.63rem;
+}
+
+.emptyStateBox {
+  flex: 1;
+  border: 2px dashed var(--text-placeholder);
+  border-radius: 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 1.5rem;
+  color: var(--text-muted);
+  box-shadow: var(--shadow-xs);
+}
+
+.posterGridFrame {
+  display: grid;
+  grid-template-columns: var(--glue-margin) minmax(0, 1fr) var(--glue-margin);
+  grid-template-rows: var(--glue-margin) minmax(0, 1fr) var(--glue-margin);
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.marginTop,
+.marginBottom {
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.38rem;
+  padding: 0 2mm;
+  overflow: hidden;
+  white-space: nowrap;
+  font-weight: 700;
+  line-height: 1;
+  font-size: var(--margin-font-size, 9px);
+}
+
+.marginTop {
+  border-bottom: var(--cut-line-top, none);
+  color: var(--top-margin-color, var(--text-main));
+}
+
+.marginBottom {
+  border-top: var(--cut-line-bottom, none);
+  color: var(--bottom-margin-color, var(--text-muted));
+}
+
+.marginLeft,
+.marginRight {
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  white-space: nowrap;
+  font-weight: 700;
+  line-height: 1;
+  font-size: var(--margin-font-size, 9px);
+}
+
+.marginLeft {
+  border-right: var(--cut-line-left, none);
+  color: var(--left-margin-color, var(--text-subtle));
+}
+
+.marginLeft span {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+}
+
+.marginRight {
+  border-left: var(--cut-line-right, none);
+  color: var(--right-margin-color, var(--text-subtle));
+}
+
+.marginRight span {
+  writing-mode: vertical-rl;
+}
+
+.contentBox {
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.tileImage {
+  max-width: 100%;
+  max-height: 100%;
+  width: var(--tile-w);
+  height: var(--tile-h);
+  object-fit: contain;
+}
+
+.overflowLabel {
+  font-size: 0.69rem;
+  color: var(--text-placeholder);
+  margin: auto;
+}
